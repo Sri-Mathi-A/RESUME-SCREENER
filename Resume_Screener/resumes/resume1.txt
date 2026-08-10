@@ -1,0 +1,30 @@
+Name: Aditi Sharma
+
+Summary:
+Python Developer with 3 years of experience building web applications using Django and Flask.
+Skilled in REST API design, SQL databases, and version control with Git.
+
+Skills:
+- Python, Django, Flask
+- SQL, MySQL, PostgreSQL
+- REST API development and integration
+- Object Oriented Programming
+- Data structures and algorithms
+- Git and version control
+- Unit testing and debugging
+- Linux environment
+- Docker basics
+- Agile and Scrum methodology
+
+Experience:
+Software Engineer, Tech Solutions Pvt Ltd (2022 - Present)
+- Developed and maintained scalable Python applications using Django
+- Built REST APIs consumed by mobile and web clients
+- Wrote unit tests and participated in code reviews
+- Worked closely with QA and DevOps teams to debug production issues
+
+Education:
+Bachelor of Engineering in Computer Science
+
+Soft Skills:
+Strong communication, teamwork, and problem solving ability. Able to manage time effectively while working independently.

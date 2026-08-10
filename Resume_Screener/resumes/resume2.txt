@@ -1,0 +1,27 @@
+Name: Rohit Verma
+
+Summary:
+Frontend focused developer with some backend exposure, primarily working with JavaScript and Node.js.
+Basic familiarity with Python and databases.
+
+Skills:
+- JavaScript, Node.js, React
+- HTML, CSS
+- Python basics
+- MongoDB
+- Git version control
+- REST API integration
+- Agile methodology
+
+Experience:
+Junior Web Developer, Bright Web Studio (2023 - Present)
+- Built user interfaces using React and JavaScript
+- Consumed REST APIs to fetch and display data
+- Used Git for version control and collaborated with a small team
+- Occasionally worked on small Python scripts for automation
+
+Education:
+Bachelor of Computer Applications
+
+Soft Skills:
+Good communication skills and a fast learner. Enjoys collaborating in team environments.

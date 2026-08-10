@@ -1,0 +1,47 @@
+RESUME SCREENING REPORT
+========================================
+
+Resume: resume1.txt
+Match Score: 51.82%
+
+Matched Skills:
+ability, agile, algorithms, api, apis, applications, code, communication, computer, control, data, databases, debug, debugging, design, developer, devops, django, docker, education, effectively, engineering, environment, experience, flask, git, independently, integration, issues, linux, manage, methodology, mysql, object, oriented, problem, programming, python, qa, rest, reviews, scalable, science, scrum, skilled, skills, soft, solving, sql, strong, structures, teams, teamwork, testing, time, unit, version
+
+Missing Skills:
+aws, bachelors, best, build, clean, cloud, collaborate, consume, containerization, crossfunctional, degree, develop, efficient, existing, familiarity, field, follow, frameworks, good, growing, including, job, join, knowledge, learning, libraries, looking, machine, maintain, mongodb, nosql, numpy, pandas, participate, platforms, practices, preferred, product, proficiency, queries, related, required, resolve, responsibilities, such, team, technical, title, understanding, welldocumented, work, write, writing
+
+Extra Skills:
+2022, able, aditi, bachelor, basics, building, built, clients, closely, consumed, developed, development, engineer, ltd, maintained, mobile, name, participated, postgresql, present, production, pvt, sharma, software, solutions, summary, tech, tests, using, web, while, worked, working, wrote, years
+
+----------------------------------------
+
+Resume: resume2.txt
+Match Score: 21.82%
+
+Matched Skills:
+agile, api, apis, applications, communication, computer, control, data, databases, developer, education, experience, familiarity, git, good, integration, methodology, mongodb, python, rest, skills, soft, team, version
+
+Missing Skills:
+ability, algorithms, aws, bachelors, best, build, clean, cloud, code, collaborate, consume, containerization, crossfunctional, debug, debugging, degree, design, develop, devops, django, docker, effectively, efficient, engineering, environment, existing, field, flask, follow, frameworks, growing, including, independently, issues, job, join, knowledge, learning, libraries, linux, looking, machine, maintain, manage, mysql, nosql, numpy, object, oriented, pandas, participate, platforms, practices, preferred, problem, product, proficiency, programming, qa, queries, related, required, resolve, responsibilities, reviews, scalable, science, scrum, skilled, solving, sql, strong, structures, such, teams, teamwork, technical, testing, time, title, understanding, unit, welldocumented, work, write, writing
+
+Extra Skills:
+2023, automation, bachelor, backend, basic, basics, bright, built, collaborated, collaborating, consumed, css, display, enjoys, environments, exposure, fast, fetch, focused, frontend, html, interfaces, javascript, junior, learner, name, nodejs, occasionally, present, primarily, react, rohit, scripts, small, some, studio, summary, used, user, using, verma, web, worked, working
+
+----------------------------------------
+
+Resume: resume3.txt
+Match Score: 11.82%
+
+Matched Skills:
+communication, design, education, experience, problem, skills, soft, solving, strong, teams, teamwork, technical, writing
+
+Missing Skills:
+ability, agile, algorithms, api, apis, applications, aws, bachelors, best, build, clean, cloud, code, collaborate, computer, consume, containerization, control, crossfunctional, data, databases, debug, debugging, degree, develop, developer, devops, django, docker, effectively, efficient, engineering, environment, existing, familiarity, field, flask, follow, frameworks, git, good, growing, including, independently, integration, issues, job, join, knowledge, learning, libraries, linux, looking, machine, maintain, manage, methodology, mongodb, mysql, nosql, numpy, object, oriented, pandas, participate, platforms, practices, preferred, product, proficiency, programming, python, qa, queries, related, required, resolve, responsibilities, rest, reviews, scalable, science, scrum, skilled, sql, structures, such, team, testing, time, title, understanding, unit, version, welldocumented, work, write
+
+Extra Skills:
+2021, administration, ads, agency, analytics, analyzed, bachelor, background, basic, business, calendars, campaign, campaigns, collateral, content, context, coordinated, creative, creativity, digital, excel, excellent, executive, google, limited, managed, management, marketing, media, nair, name, performance, present, presentation, priya, professional, reporting, sales, sem, seo, social, strategy, summary, using
+
+----------------------------------------
+
+
+Recommended Candidate: resume1.txt (51.82% match)

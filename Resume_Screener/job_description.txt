@@ -1,0 +1,37 @@
+Job Title: Python Developer
+
+We are looking for a skilled Python Developer to join our growing engineering team.
+
+Responsibilities:
+- Design, develop, and maintain scalable Python applications
+- Write clean, efficient, and well-documented code
+- Work with SQL and NoSQL databases such as MySQL and MongoDB
+- Build and consume REST APIs
+- Collaborate with cross-functional teams including QA, DevOps, and Product
+- Debug and resolve technical issues in existing applications
+- Participate in code reviews and follow best practices
+
+Required Skills:
+- Strong proficiency in Python
+- Experience with Django or Flask frameworks
+- Good understanding of Object Oriented Programming
+- Experience with SQL databases and writing queries
+- Familiarity with Git and version control
+- Knowledge of REST API design and integration
+- Understanding of data structures and algorithms
+- Experience with unit testing and debugging
+- Familiarity with Linux environment
+
+Preferred Skills:
+- Experience with AWS or cloud platforms
+- Knowledge of Docker and containerization
+- Familiarity with Agile and Scrum methodology
+- Experience with machine learning libraries such as pandas and numpy
+
+Education:
+- Bachelor's degree in Computer Science, Engineering, or related field
+
+Soft Skills:
+- Strong communication and teamwork skills
+- Good problem solving ability
+- Ability to work independently and manage time effectively
