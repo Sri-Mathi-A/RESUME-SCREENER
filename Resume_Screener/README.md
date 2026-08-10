@@ -118,17 +118,3 @@ Resume_Screener/
 Recommended Candidate:
 resume1.txt with 51.82 % match
 ```
-
----
-
-## Notes / Limitations
-- Matching is based purely on keyword overlap, not semantic meaning (e.g., "Python" and "PY" would not be treated as the same skill).
-- Only `.txt` resume files are supported; convert PDF/DOCX resumes to plain text before use.
-- The stop-word list is a small custom set and can be expanded for better keyword extraction.
-
-## Possible Future Improvements
-- Support PDF and DOCX resumes directly
-- Weight keywords by importance (e.g., required vs. preferred skills)
-- Use synonym matching (e.g., "JS" ↔ "JavaScript")
-- Add a simple GUI or web interface
-- Export results to CSV/Excel in addition to `results.txt`
